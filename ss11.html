@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #FFFFFF;
+      color: #333333;
+    }
+    header {
+        background-color: #C0392B;
+        color: white;
+        
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+      justify-content: center;
+      font-size: 20px;
+      
+    }
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        
+    }
+    .tile h2 {
+        font-size: 36px;
+    }
+    nav a {
+        gap: 20px;
+    }
+    .review {
+        display: flex;
+        justify-content: space-between;
+        width: 1000px;
+        height: 369.38px;
+        
+        align-items: center;
+        padding: 16px 0;
+        margin: 40px;
+    }
+    .anh img  {
+        width: 475px;
+        height: 365px;
+
+    }
+    .cards {
+        display: flex;
+        gap: 30px;
+        margin: 50px;
+        justify-content: center;
+    }
+    .card {
+        background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      width: 300px;
+      height: 280px;
+      overflow: hidden;
+    }
+    .card img {
+        height: 298px;
+        width: 180;
+      object-fit: cover;
+    }
+    footer {
+        background-color: black;
+        color: #FFFFFF;
+        text-align: center;
+        padding: 40px 0 20px;
+    }
+    h4 {
+        font-size: 36px;
+        text-align: center;
+        color: #C0392B;
+        height: 40px;
+    }
+</style>
+<body>
+    <header>
+        <div class="header-container">
+        <div class="logo"><h1>Phở Nhà</h1></div>
+        <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Thực Đơn</a>
+        <a href="#">Liên Hệ</a>
+        </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="review">
+            <div class="tile">
+                <h2>Phở Ngon - Chuẩn Vị Hà Nội</h2>
+                <p>Nước dùng hầm từ xương bò tươi trong 10 tiếng
+Thịt bò mềm, bánh phở dai ngon
+Mở cửa từ 6h sáng mỗi ngày</p>
+            </div>
+            <div class="anh">
+                <img src="./23e6923c8458d3f6f5a5d92b481aed5852e0962b.jpg" alt="">
+            </div>
+        </div>
+    </main>
+
+    <section>
+        <h4>Thực đơn</h4>
+        <div class="cards">
+            <div class="card">
+                <img src="./73a29020f33b585fb0eaed765a2b8950a4aa380f.png" alt="">
+                <h3>Phở bò tái</h3>
+                <h2>55.000đ</h2>
+            </div>
+            <div class="card">
+                <img src="./a3b909d2da28716501a008ec4cf92bf289b66241.jpg" alt="">
+                <h3>Phở Gà</h3>
+                <h2>50.000đ</h2>
+            </div>
+            <div class="card">
+                <img src="./0430e0b3e38e46dd7fe85e90af9e399e80face7d.jpg" alt="">
+                <h3>Phở Đặc Biệt</h3>
+                <h2>68.000đ</h2>
+            </div>
+            
+        </div>
+
+    </section>
+
+    <footer>
+        Quán Phở Nhà • 123 Đường Giải Phóng, Hà Nội • 0904 123 456
+    </footer>
+    
+</body>
+</html>
